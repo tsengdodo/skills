@@ -49,12 +49,16 @@ cp -r ats-resume-generator ~/.claude/skills/
 | Skill 名稱 | 用途簡述 | 路徑 |
 | --- | --- | --- |
 | ats-resume-generator | 依目標職缺描述（JD）與真實經歷，逐步引導產出 ATS 友善、單欄純文字、不造假的客製化履歷 | [`ats-resume-generator/`](./ats-resume-generator/SKILL.md) |
+| daily-report | 彙整指定日期（預設今天）的 Git 活動：commit、變更檔案，依主題整理成易讀的每日報告並詢問待辦事項，另存至 repo 的 `dailyReport/`（不納入版控） | [`daily-report/`](./daily-report/SKILL.md) |
 
 ## 資料夾結構
 
 ```
 .
+├── CLAUDE.md
 ├── README.md
-└── ats-resume-generator/
+├── ats-resume-generator/
+│   └── SKILL.md
+└── daily-report/
     └── SKILL.md
 ```
